@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b5304a">
+<title>Feliz Navidad · Yuyay K'uychi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#3b1f2a; --vino:#8a2b45; --vino2:#b0405f; --lila:#c9b3f2; --lilaD:#6b3fa0;
+  --pino:#2f7a55; --crema:#fff7ee; --dorado:#e8bf62; --papel:rgba(255,250,244,.94);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--tinta);min-height:100vh;overflow-x:hidden;background:#c9475f}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+  background:linear-gradient(180deg,#b5304a 0%,#c9475f 45%,#da6a7a 80%,#e68b94 100%)}
+#nieve{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.sec{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:34px 18px 40px;text-align:center;position:relative}
+.wrap{width:100%;max-width:520px;margin:0 auto}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08}
+.manu{font-family:Caveat,"Segoe Script",cursive}
+
+/* ---------- Portada ---------- */
+#portada{overflow:hidden}
+.guirnalda{position:absolute;top:0;left:0;width:100%;height:110px;pointer-events:none}
+.guirnalda .foco{animation:twinkle 2.6s ease-in-out infinite}
+.guirnalda .foco:nth-child(2n){animation-delay:.7s}
+.guirnalda .foco:nth-child(3n){animation-delay:1.4s}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45}}
+.eyebrow{font-size:30px;color:#ffe7a8;margin-bottom:6px}
+#portada h1{font-size:clamp(46px,14vw,86px);color:#fff7ee;text-shadow:0 2px 0 rgba(120,20,45,.55),0 10px 28px rgba(90,10,30,.35)}
+.para{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(24px,6vw,34px);color:#fff7ee;margin:14px 0 4px}
+.estrella-mini{display:block;width:46px;height:46px;margin:14px auto 22px;filter:drop-shadow(0 4px 10px rgba(232,191,98,.6));animation:flota 3.4s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(4deg)}}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:700 17px Nunito,sans-serif;color:#fff;
+  padding:15px 30px;border-radius:999px;background:linear-gradient(135deg,#2a7450,#3f9a6a);
+  box-shadow:0 10px 24px rgba(20,70,45,.4);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.luz:focus-visible,#musica:focus-visible,a:focus-visible{outline:3px solid #ffe7a8;outline-offset:3px}
+.nota{margin-top:16px;font-size:14px;color:#ffeede;opacity:.92}
+
+/* ---------- Árbol ---------- */
+#arbol h2{font-size:clamp(28px,8vw,40px);color:#fff7ee;text-shadow:0 2px 0 rgba(120,20,45,.5)}
+.sub{margin:8px 0 6px;font-size:16px;color:#fff0e4}
+.contador{display:inline-flex;gap:6px;align-items:center;margin:8px 0 2px;padding:6px 14px;border-radius:999px;
+  background:rgba(255,250,244,.92);border:1.5px solid #f3cdd0;font-weight:700;font-size:14px;color:var(--vino)}
+.contador i{width:9px;height:9px;border-radius:50%;background:#f0c9cc;display:inline-block;transition:.3s}
+.contador i.on{background:var(--dorado);box-shadow:0 0 8px var(--dorado)}
+#arbolSvg{width:min(100%,370px);height:auto;max-height:50svh;margin:6px auto 0;display:block;overflow:visible;-webkit-tap-highlight-color:transparent}
+.luz{cursor:pointer;outline:none}
+.luz .bola{fill:var(--c);filter:grayscale(.6) brightness(1.1);opacity:.72;transition:filter .4s,opacity .4s}
+.luz .halo{fill:none;stroke:#fff;stroke-width:1.8;stroke-dasharray:3 4;transform-box:fill-box;transform-origin:center;animation:giro 7s linear infinite}
+.luz.on .halo{display:none}
+.luz.on .bola{filter:drop-shadow(0 0 7px var(--c));opacity:1;animation:latido 2.6s ease-in-out infinite}
+.luz:focus-visible .halo{stroke:#ffe7a8;stroke-width:2.4}
+@keyframes giro{to{transform:rotate(360deg)}}
+@keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.luz .bola{transform-box:fill-box;transform-origin:center}
+.brillo{fill:#fff;opacity:.75;pointer-events:none}
+.estrella-glow{opacity:0;transition:opacity 1s}
+.todo .estrella-glow{opacity:1;animation:pulso 2.4s ease-in-out infinite}
+@keyframes pulso{0%,100%{opacity:.55}50%{opacity:1}}
+.papel{width:100%;max-width:440px;min-height:128px;margin:12px auto 0;padding:20px 22px;border-radius:22px;background:var(--papel);
+  border:2px solid #f3cdd0;box-shadow:0 12px 30px rgba(90,10,30,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.papel .etq{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--vino);font-weight:700}
+.papel p{font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,23px);line-height:1.35;color:var(--tinta)}
+.papel.cambia p,.papel.cambia .etq{animation:entra .55s ease both}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#btnCarta{margin-top:22px;display:none}
+#btnCarta.ver{display:inline-flex;animation:entra .7s ease both}
+
+/* ---------- Carta ---------- */
+#carta{padding-top:50px}
+.hoja{position:relative;width:100%;max-width:480px;margin:0 auto;padding:34px 28px 30px;border-radius:10px;text-align:left;
+  background:#fffdf8 repeating-linear-gradient(transparent 0 33px,rgba(63,125,92,.26) 33px 34px);
+  border:1.5px solid #f3e1dc;box-shadow:0 18px 44px rgba(90,10,30,.32),0 2px 0 #fff inset;transform:rotate(-.6deg)}
+.hoja::before{content:"";position:absolute;top:-13px;left:50%;width:92px;height:26px;margin-left:-46px;transform:rotate(-2deg);
+  background:repeating-linear-gradient(135deg,#d4283f 0 8px,#fffaf2 8px 16px);opacity:.92;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.hoja p{font-family:Caveat,"Segoe Script",cursive;font-size:clamp(24px,6.4vw,29px);line-height:34px;color:#4a2433;margin-bottom:34px;font-weight:500}
+.hoja p:last-of-type{margin-bottom:0}
+.hoja .sal{font-weight:700;color:var(--vino)}
+.hoja .firmaDe{text-align:right;margin-top:34px;font-weight:700;color:var(--vino)}
+.hoja p{opacity:0;transform:translateY(8px)}
+.hoja.abierta p{animation:entra .8s ease both}
+.hoja.abierta p:nth-child(2){animation-delay:.5s}.hoja.abierta p:nth-child(3){animation-delay:1.1s}
+.hoja.abierta p:nth-child(4){animation-delay:1.7s}.hoja.abierta p:nth-child(5){animation-delay:2.3s}
+.cuenta{margin:38px auto 0;text-align:center}
+.cuenta .cab{font-size:15px;color:#fff0e4;margin-bottom:10px}
+.cuenta .caja{display:inline-flex;gap:10px}
+.cuenta .u{min-width:68px;padding:10px 6px 8px;border-radius:16px;background:rgba(255,250,244,.92);border:1.5px solid #f3cdd0}
+.cuenta .u b{display:block;font:700 28px Fraunces,Georgia,serif;color:var(--vino);font-variant-numeric:tabular-nums}
+.cuenta .u span{font-size:12px;color:var(--pino);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- Pie ---------- */
+.pie{padding:34px 18px 56px;text-align:center}
+.pie .firma{font-family:Fraunces,Georgia,serif;font-size:20px;color:#fff7ee}
+.pie .firma a{color:#ffe7a8;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.pie .tip{margin-top:6px;font-size:14px;color:#ffeede;opacity:.9}
+
+/* ---------- Música ---------- */
+#musica{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:20;width:48px;height:48px;border-radius:50%;
+  border:2px solid #f3cdd0;background:rgba(255,250,244,.94);cursor:pointer;display:none;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(80,50,130,.22)}
+#musica.ver{display:flex}
+#musica svg{width:24px;height:24px}
+#musica .x{display:none}
+#musica[aria-pressed="false"] .x{display:block}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<canvas id="nieve" aria-hidden="true"></canvas>
+
+<button id="musica" aria-label="Música" aria-pressed="true" title="Música">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#8a2b45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="x" d="M3 3l18 18" stroke="#8a2b45"/></svg>
+</button>
+
+<!-- ============ PORTADA ============ -->
+<header class="sec" id="portada">
+  <svg class="guirnalda" id="guirnalda" viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="wrap">
+    <div class="eyebrow manu">Una tarjeta para ti</div>
+    <h1>Feliz<br>Navidad</h1>
+    <div class="para" id="paraTxt">Para ti</div>
+    <svg class="estrella-mini" viewBox="-12 -12 24 24" aria-hidden="true"><polygon id="estMini" fill="#f2cf72" stroke="#e8bf62" stroke-width="1.2" stroke-linejoin="round"/></svg>
+    <button class="btn" id="abrir">Abrir mi tarjeta <span aria-hidden="true">✨</span></button>
+    <p class="nota" id="notaMusica" hidden>Tiene música suave. Si estás en un lugar tranquilo, sube el volumen 🎵</p>
+  </div>
+</header>
+
+<!-- ============ ÁRBOL ============ -->
+<main class="sec" id="arbol">
+  <div class="wrap">
+    <h2>Enciende tu arbolito</h2>
+    <p class="sub">Toca cada luz: guarda un mensajito para ti.</p>
+    <div class="contador" id="contador" aria-live="polite"><span id="nLuces">0 / 7</span></div>
+
+    <svg id="arbolSvg" viewBox="0 0 360 420" role="group" aria-label="Arbolito de chenille con siete luces">
+      <defs>
+        <filter id="fuzz" x="-8%" y="-8%" width="116%" height="116%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="5.5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+        <radialGradient id="gEst" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#fff3b8" stop-opacity=".95"/><stop offset="1" stop-color="#fff3b8" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="gMaceta" x1="0" x2="1"><stop offset="0" stop-color="#f6dc94"/><stop offset=".5" stop-color="#e8bf62"/><stop offset="1" stop-color="#c9a040"/></linearGradient>
+      </defs>
+      <ellipse cx="180" cy="404" rx="108" ry="9" fill="rgba(80,10,30,.28)"/>
+      <g id="follaje" filter="url(#fuzz)"></g>
+      <g id="maceta" filter="url(#fuzz)">
+        <path d="M130 338 L230 338 L220 398 Q180 408 140 398 Z" fill="url(#gMaceta)"/>
+        <rect x="124" y="330" width="112" height="20" rx="9" fill="#d4283f"/>
+        <ellipse cx="180" cy="332" rx="50" ry="9" fill="#fffaf2"/>
+      </g>
+      <circle class="estrella-glow" cx="180" cy="46" r="46" fill="url(#gEst)"/>
+      <g filter="url(#fuzz)"><polygon id="estArbol" fill="#f2cf72" stroke="#e8bf62" stroke-width="3" stroke-linejoin="round"/></g>
+      <g id="luces"></g>
+    </svg>
+
+    <div class="papel" id="papel" aria-live="polite">
+      <span class="etq" id="etq">Tu primera luz te espera</span>
+      <p id="msg">Toca cualquier bolita del arbolito.</p>
+    </div>
+
+    <button class="btn" id="btnCarta">Ver mi carta <span aria-hidden="true">💌</span></button>
+  </div>
+</main>
+
+<!-- ============ CARTA ============ -->
+<section class="sec" id="carta" hidden>
+  <div class="wrap">
+    <div class="hoja" id="hoja">
+      <p class="sal" id="cSal"></p>
+      <p id="c1"></p>
+      <p id="c2"></p>
+      <p id="c3"></p>
+      <p class="firmaDe" id="cDe"></p>
+    </div>
+    <div class="cuenta">
+      <div class="cab" id="cuentaCab">Faltan para Navidad</div>
+      <div class="caja" id="cuentaCaja">
+        <div class="u"><b id="cD">0</b><span>días</span></div>
+        <div class="u"><b id="cH">0</b><span>horas</span></div>
+        <div class="u"><b id="cM">0</b><span>min</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <p class="firma">Con cariño, <a href="#" data-yuyay-firma>Yuyay K'uychi</a></p>
+  <p class="tip">¿Quieres una tarjeta así para alguien especial? Toca la firma 🎄</p>
+</footer>
+
+<noscript><p style="padding:24px;text-align:center">Esta tarjeta necesita JavaScript para encender las luces del arbolito.</p></noscript>
+
+<script src="yuyay-firma.js"></script>
+<script>
+/* =====================================================================
+   CONTENIDO — aquí editas todo lo que se lee en la tarjeta
+   Personalizar por enlace:  index.html?para=Nombre&de=Tu%20nombre
+   ===================================================================== */
+const CONTENIDO = {
+  luces: [
+    "Gracias por estar este año, incluso en los días difíciles.",
+    "Tus risas hacen que cualquier mesa se sienta como hogar.",
+    "Ojalá esta Navidad llegue con calma y el corazón tranquilo.",
+    "Lo que das sin darte cuenta, a otras personas les cambia el día.",
+    "Para el año que viene: más abrazos, menos prisa y sueños que se animen a empezar.",
+    "Cada hilo de este arbolito se enrolló pensando en ti.",
+    "Feliz Navidad. Gracias por existir en mi vida."
+  ],
+  carta: [
+    "Este arbolito de chenille se hizo a mano, hilo por hilo, pensando en ti. No es solo un adorno: es mi manera de decirte que me alegra tenerte cerca.",
+    "Que esta Navidad te abrace con calma, con risas y con la mesa llena de cariño. Y que cada vez que mires tu arbolito recuerdes que alguien se acordó de ti con todo el corazón.",
+    "Feliz Navidad."
+  ],
+  navidad: "2026-12-25T00:00:00-05:00"
+};
+/* Colores de las 7 luces */
+const COLORES = ["#d4283f","#f2c75c","#fbf6ee","#9fc6ee","#f4a3b5","#e8bf62","#a8223a"];
+/* Posición de cada luz sobre el árbol (x, y) */
+const POS = [[172,118],[205,150],[150,196],[214,226],[140,276],[222,290],[170,318]];
+
+/* ---------- parámetros del enlace ---------- */
+const Q = new URLSearchParams(location.search);
+const PARA = (Q.get('para')||'').trim().slice(0,40);
+const DE   = (Q.get('de')||'').trim().slice(0,40);
+document.getElementById('paraTxt').textContent = PARA ? 'Para ' + PARA : 'Para ti';
+if (PARA) document.title = 'Feliz Navidad, ' + PARA + ' · Yuyay K\'uychi';
+
+/* ---------- utilidades SVG ---------- */
+const NS = 'http://www.w3.org/2000/svg';
+const el = (n, a={}, p) => { const e=document.createElementNS(NS,n); for(const k in a) e.setAttribute(k,a[k]); if(p) p.appendChild(e); return e; };
+function rng(s){ return () => (s = (s*16807) % 2147483647) / 2147483647; }
+function estrella(cx, cy, R, r){ const pts=[]; for(let i=0;i<10;i++){ const a=-Math.PI/2+i*Math.PI/5, rr=i%2?r:R; pts.push((cx+rr*Math.cos(a)).toFixed(1)+','+(cy+rr*Math.sin(a)).toFixed(1)); } return pts.join(' '); }
+
+/* estrellitas */
+document.getElementById('estMini').setAttribute('points', estrella(0,0,10.5,4.6));
+document.getElementById('estArbol').setAttribute('points', estrella(180,46,24,10.5));
+
+/* ---------- guirnalda de la portada ---------- */
+(function(){
+  const g = document.getElementById('guirnalda');
+  el('path',{d:'M0 8 Q50 58 100 14 T200 14 T300 14 T400 10',fill:'none',stroke:'#2d6a4a','stroke-width':1.6,'vector-effect':'non-scaling-stroke'},g);
+  const col=['#f2c75c','#fbf6ee','#7fd3a0','#f4a3b5','#f2c75c','#9fd0ff'];
+  const pts=[[28,34],[62,45],[100,35],[140,22],[180,22],[222,24],[262,23],[302,22],[342,22],[378,16]];
+  pts.forEach((p,i)=>{ const f=el('g',{class:'foco'},g);
+    el('circle',{cx:p[0],cy:p[1]+8,r:6.5,fill:col[i%col.length],stroke:'#fff','stroke-width':1.2},f);
+    el('rect',{x:p[0]-2.5,y:p[1]-1,width:5,height:5,rx:1.2,fill:'#2d6a4a'},f); });
+})();
+
+/* ---------- árbol de chenille ---------- */
+(function(){
+  const F = document.getElementById('follaje'), R = rng(11);
+  const verdes = ['#2f8f5b','#3aa06a','#277a4d','#52b57d','#1f6a42'];
+  const tiers = [{a:170,b:337,hw:142},{a:112,b:257,hw:108},{a:62,b:177,hw:72}];
+  tiers.forEach(t=>{
+    for(let y=t.a+9; y<=t.b; y+=7){
+      const k=(y-t.a)/(t.b-t.a), w=t.hw*k+3, cx=180;
+      const n=Math.max(3,Math.round(w/8));
+      let d='M'+(cx-w).toFixed(1)+' '+y;
+      for(let i=1;i<=n;i++){
+        const x=cx-w+2*w*i/n, c=cx-w+2*w*(i-.5)/n;
+        d+=' Q'+c.toFixed(1)+' '+(y+(i%2?6:-6)+(R()-.5)*3).toFixed(1)+' '+x.toFixed(1)+' '+y;
+      }
+      el('path',{d,fill:'none',stroke:verdes[Math.floor(R()*verdes.length)],'stroke-width':12.5,'stroke-linecap':'round','stroke-linejoin':'round'},F);
+    }
+  });
+  /* puntitas de brillo, como hilitos claros */
+  for(let i=0;i<70;i++){
+    const t=tiers[Math.floor(R()*3)], y=t.a+10+R()*(t.b-t.a-12), k=(y-t.a)/(t.b-t.a), w=t.hw*k*(0.9*(R()*2-1));
+    el('circle',{cx:(180+w).toFixed(1),cy:y.toFixed(1),r:(1+R()*1.4).toFixed(1),fill:'#f3fbf4',opacity:.5+R()*.35},F);
+  }
+})();
+
+/* ---------- luces ---------- */
+const L = document.getElementById('luces'), lit = new Set(), TOTAL = CONTENIDO.luces.length;
+const gs = [];
+POS.forEach((p,i)=>{
+  const g = el('g',{class:'luz',tabindex:0,role:'button','aria-label':'Luz '+(i+1)+' de '+TOTAL+', apagada'},L);
+  g.style.setProperty('--c', COLORES[i]);
+  el('circle',{class:'halo',cx:p[0],cy:p[1],r:17},g);
+  el('rect',{x:p[0]-3.6,y:p[1]-15,width:7.2,height:6,rx:1.6,fill:'#d9b45a'},g);
+  el('circle',{class:'bola',cx:p[0],cy:p[1],r:11},g);
+  el('ellipse',{class:'brillo',cx:p[0]-3.6,cy:p[1]-3.8,rx:3,ry:2,transform:'rotate(-30 '+(p[0]-3.6)+' '+(p[1]-3.8)+')'},g);
+  /* zona de toque más grande para el dedo */
+  el('circle',{cx:p[0],cy:p[1],r:20,fill:'transparent'},g);
+  g.addEventListener('click',()=>encender(i));
+  g.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); encender(i); } });
+  gs.push(g);
+});
+
+const papel=document.getElementById('papel'), etq=document.getElementById('etq'), msg=document.getElementById('msg'), nL=document.getElementById('nLuces');
+function pintaContador(){ nL.textContent = lit.size+' / '+TOTAL; }
+function mostrar(i){
+  etq.textContent = 'Luz '+(i+1);
+  msg.textContent = CONTENIDO.luces[i];
+  papel.classList.remove('cambia'); void papel.offsetWidth; papel.classList.add('cambia');
+}
+function encender(i){
+  const g = gs[i], ya = lit.has(i);
+  if(!ya){
+    lit.add(i); g.classList.add('on'); g.setAttribute('aria-label','Luz '+(i+1)+' de '+TOTAL+', encendida');
+    const r = g.getBoundingClientRect(); chispas(r.left+r.width/2, r.top+r.height/2, 14, COLORES[i]);
+    campanita(i);
+    pintaContador();
+  }
+  mostrar(i);
+  if(!ya && lit.size===TOTAL) final();
+}
+function final(){
+  document.getElementById('arbolSvg').classList.add('todo');
+  const s = document.getElementById('arbolSvg').getBoundingClientRect();
+  [0,350,700].forEach((d,j)=>setTimeout(()=>chispas(s.left+s.width/2, s.top+s.height*.2, 40, null),d));
+  nieveMas = true;
+  setTimeout(()=>{ etq.textContent='¡Tu arbolito está encendido!'; msg.textContent='Guardé una carta para ti, al final del camino.';
+    papel.classList.remove('cambia'); void papel.offsetWidth; papel.classList.add('cambia');
+    document.getElementById('btnCarta').classList.add('ver'); },1800);
+}
+
+/* ---------- carta ---------- */
+document.getElementById('btnCarta').addEventListener('click',()=>{
+  const c=document.getElementById('carta'); c.hidden=false;
+  document.getElementById('cSal').textContent = PARA ? PARA+',' : 'Para ti,';
+  CONTENIDO.carta.forEach((t,i)=>{ document.getElementById('c'+(i+1)).textContent=t; });
+  document.getElementById('cDe').textContent = DE ? 'Con cariño, '+DE : 'Con cariño';
+  requestAnimationFrame(()=>{ c.scrollIntoView({behavior:'smooth'}); setTimeout(()=>document.getElementById('hoja').classList.add('abierta'),500); });
+});
+
+/* ---------- cuenta regresiva ---------- */
+(function(){
+  const meta = new Date(CONTENIDO.navidad), cab=document.getElementById('cuentaCab'), caja=document.getElementById('cuentaCaja');
+  const D=document.getElementById('cD'),H=document.getElementById('cH'),M=document.getElementById('cM');
+  function tic(){
+    const ms = meta - new Date();
+    if(ms<=0){
+      const hoy = (new Date() - meta) < 864e5;
+      cab.textContent = hoy ? '¡Hoy es Navidad!' : 'Que la magia dure todo el año';
+      caja.style.display='none'; return;
+    }
+    caja.style.display='';
+    const m=Math.floor(ms/6e4); D.textContent=Math.floor(m/1440); H.textContent=Math.floor(m%1440/60); M.textContent=m%60;
+  }
+  tic(); setInterval(tic,30000);
+})();
+
+/* ---------- nieve y chispas ---------- */
+const cv=document.getElementById('nieve'), cx=cv.getContext('2d');
+const REDUCIDO = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,copos=[],sp=[],nieveMas=false;
+function tam(){ const d=Math.min(devicePixelRatio||1,2); W=innerWidth; H=innerHeight; cv.width=W*d; cv.height=H*d; cx.setTransform(d,0,0,d,0,0); }
+addEventListener('resize',tam); tam();
+function nuevoCopo(arriba){ return {x:Math.random()*W,y:arriba?-10:Math.random()*H,r:1.4+Math.random()*3,vy:.35+Math.random()*.9,ph:Math.random()*6.28,vx:(Math.random()-.5)*.3}; }
+const N0 = REDUCIDO ? 0 : (W<500?42:70);
+for(let i=0;i<N0;i++) copos.push(nuevoCopo(false));
+function chispas(x,y,n,col){
+  if(REDUCIDO) return;
+  const cs = col ? [col,'#fff','#f2cf72'] : ['#f4a3b5','#f2cf72','#fbf6ee','#7fd3a0','#fff'];
+  for(let i=0;i<n;i++){ const a=Math.random()*6.28, v=1.5+Math.random()*3.6;
+    sp.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1.2,vida:1,c:cs[Math.floor(Math.random()*cs.length)],s:2.5+Math.random()*3.5,rot:Math.random()*6}); }
+}
+function dibujaEstrella(x,y,R,rot){ cx.beginPath(); for(let i=0;i<10;i++){ const a=rot-Math.PI/2+i*Math.PI/5, r=i%2?R*.45:R; cx[i?'lineTo':'moveTo'](x+r*Math.cos(a),y+r*Math.sin(a)); } cx.closePath(); cx.fill(); }
+let t0=0;
+function anima(t){
+  requestAnimationFrame(anima);
+  if(document.hidden) return;
+  cx.clearRect(0,0,W,H);
+  if(nieveMas && copos.length<(W<500?85:130) && !REDUCIDO) copos.push(nuevoCopo(true));
+  cx.shadowColor='rgba(120,20,40,.35)'; cx.shadowBlur=4;
+  for(const c of copos){
+    c.y+=c.vy; c.x+=c.vx+Math.sin(t/1400+c.ph)*.35;
+    if(c.y>H+8){ c.y=-8; c.x=Math.random()*W; }
+    if(c.x<-8) c.x=W+8; if(c.x>W+8) c.x=-8;
+    cx.fillStyle='rgba(255,255,255,.92)'; cx.beginPath(); cx.arc(c.x,c.y,c.r,0,6.283); cx.fill();
+  }
+  cx.shadowBlur=0;
+  for(let i=sp.length-1;i>=0;i--){
+    const p=sp[i]; p.x+=p.vx; p.y+=p.vy; p.vy+=.07; p.vx*=.985; p.vida-=.014; p.rot+=.08;
+    if(p.vida<=0){ sp.splice(i,1); continue; }
+    cx.globalAlpha=Math.max(0,p.vida); cx.fillStyle=p.c; dibujaEstrella(p.x,p.y,p.s,p.rot);
+  }
+  cx.globalAlpha=1;
+}
+requestAnimationFrame(anima);
+
+/* ---------- música: tu propia canción ----------
+   Pon un archivo llamado musica.mp3 junto a index.html (misma carpeta).
+   Si no existe, la tarjeta simplemente queda en silencio y no se muestra el botón de música. */
+const MUSICA_ARCHIVO = 'musica.mp3';
+const VOLUMEN = 0.55;
+const audio = new Audio(); audio.loop = true; audio.preload = 'auto'; audio.volume = 0;
+let hayMusica = false, quiereMusica = true, fade = null;
+const btnMusica = document.getElementById('musica'), notaMusica = document.getElementById('notaMusica');
+audio.addEventListener('canplay', () => { if(hayMusica) return; hayMusica = true; btnMusica.classList.add('ver'); notaMusica.hidden = false; }, {once:false});
+audio.src = MUSICA_ARCHIVO;
+function subeVolumen(){ clearInterval(fade); fade = setInterval(()=>{ audio.volume = Math.min(VOLUMEN, audio.volume+.03); if(audio.volume>=VOLUMEN) clearInterval(fade); },120); }
+function iniciaMusica(){
+  if(!hayMusica || !quiereMusica) return;
+  audio.play().then(subeVolumen).catch(()=>{ btnMusica.setAttribute('aria-pressed','false'); quiereMusica=false; });
+}
+btnMusica.addEventListener('click', function(){
+  if(audio.paused){ quiereMusica=true; audio.play().then(subeVolumen).catch(()=>{}); this.setAttribute('aria-pressed','true'); }
+  else { quiereMusica=false; audio.pause(); this.setAttribute('aria-pressed','false'); }
+});
+function campanita(){ /* sin sonido extra: solo suena tu canción */ }
+
+/* ---------- abrir ---------- */
+document.getElementById('abrir').addEventListener('click',()=>{
+  iniciaMusica();
+  document.getElementById('arbol').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>
