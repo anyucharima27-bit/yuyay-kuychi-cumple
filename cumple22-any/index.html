@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz cumpleaños, Any · 22 años | Yuyay K'uychi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,800;9..144,900&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#f7f0ff;--ink:#3a2150;--cream:#fff4df;--plum:#3a2150;--magenta:#ff2e93;--cyan:#38e8ff;--red:#e11d48}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Símbolo reutilizable: mandala de retablo ayacuchano -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mandala" viewBox="0 0 200 200"><ellipse cx="100" cy="32" rx="13" ry="27" fill="#e11d6a" transform="rotate(0 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(0 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#ff9a3c" transform="rotate(30 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(30 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2fb673" transform="rotate(60 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(60 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2d5bd1" transform="rotate(90 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(90 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#e11d6a" transform="rotate(120 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(120 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#ff9a3c" transform="rotate(150 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(150 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2fb673" transform="rotate(180 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(180 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2d5bd1" transform="rotate(210 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(210 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#e11d6a" transform="rotate(240 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(240 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#ff9a3c" transform="rotate(270 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(270 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2fb673" transform="rotate(300 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(300 100 100)"/><ellipse cx="100" cy="32" rx="13" ry="27" fill="#2d5bd1" transform="rotate(330 100 100)"/><ellipse cx="100" cy="24" rx="5" ry="10" fill="#fff" transform="rotate(330 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#fff7e0" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(22.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#ffd23f" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(67.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#fff7e0" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(112.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#ffd23f" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(157.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#fff7e0" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(202.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#ffd23f" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(247.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#fff7e0" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(292.5 100 100)"/><ellipse cx="100" cy="62" rx="10" ry="19" fill="#ffd23f" stroke="#2d5bd1" stroke-width="2.5" transform="rotate(337.5 100 100)"/><circle cx="100" cy="100" r="36" fill="#2d5bd1"/><circle cx="100" cy="100" r="27" fill="#ffd23f"/><circle cx="100" cy="100" r="15" fill="#e11d6a"/><circle cx="100" cy="100" r="6" fill="#fff"/></symbol>
+</defs></svg>
+
+<!-- Barra de avance: 7 colores del recorrido -->
+<nav class="rail" id="rail" aria-hidden="true"></nav>
+
+<!-- ============ PORTADA: EL RETABLO ============ -->
+<style>
+.cover{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:26px 16px 34px;overflow:hidden;text-align:center;
+ background:radial-gradient(120% 80% at 50% 0%,#e6d8ff 0%,#f5e8fb 48%,#fdf0ee 100%)}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#c9a7f0;opacity:.35;animation:tw 3.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.9;transform:scale(1.7)}}
+.stick{position:absolute;bottom:-30px;width:10px;height:46vh;border-radius:8px;filter:blur(.4px);opacity:.7}
+.stick.a{left:7%;background:linear-gradient(#fff,#f3b6d6);box-shadow:0 0 22px 6px #f8d3e6;transform:rotate(14deg)}
+.stick.b{right:7%;background:linear-gradient(#fff,#a9dcf5);box-shadow:0 0 22px 6px #cdeafa;transform:rotate(-14deg)}
+.brand{position:relative;margin:0;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#8a5fb8}
+.cover h1{position:relative;margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(30px,8.5vw,54px);line-height:1.05}
+.cover h1 em{font-style:normal;color:#8a1d44;text-shadow:0 0 14px rgba(255,255,255,.9)}
+.sub{position:relative;margin:0;font-family:Caveat,cursive;font-size:clamp(22px,5.5vw,30px);color:#6b4bb5}
+.retablo{--w:min(74vw,320px);position:relative;z-index:1;width:var(--w);height:calc(var(--w)*1.38);perspective:1500px;margin:6px 0 4px;
+ filter:drop-shadow(0 12px 28px rgba(120,80,170,.38))}
+.roof{position:absolute;left:-4%;top:0;width:108%;height:25%;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%);z-index:4}
+.roof::after{content:"";position:absolute;inset:0;background:#fff4df;clip-path:polygon(50% 14%,91% 93%,9% 93%)}
+.roof svg{position:absolute;z-index:1;left:50%;bottom:13%;width:27%;transform:translateX(-50%)}
+.case{position:absolute;left:0;right:0;top:24%;bottom:0;border:7px solid var(--red);background:#0b4f5c;overflow:hidden}
+.case>svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.plaque{position:absolute;top:7%;left:50%;transform:translateX(-50%);background:var(--cream);color:var(--plum);font-family:Caveat,cursive;font-weight:700;font-size:clamp(15px,4.6vw,19px);padding:2px 12px;white-space:nowrap;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.num22{position:absolute;top:24%;left:0;right:0;text-align:center;font-family:Fraunces,serif;font-weight:900;font-size:clamp(84px,25vw,120px);line-height:1;color:#fff;
+ text-shadow:0 0 6px #fff,0 0 16px var(--magenta),0 0 36px var(--magenta),0 0 64px var(--magenta);animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{50%{text-shadow:0 0 6px #fff,0 0 22px var(--magenta),0 0 48px var(--magenta),0 0 84px var(--magenta)}}
+.door{position:absolute;top:24%;bottom:0;width:50%;background:#fff6e6;border:7px solid var(--red);display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;z-index:3;
+ transition:transform 1.9s cubic-bezier(.55,.05,.2,1)}
+.door.l{left:0;transform-origin:left center;border-right-width:3px}
+.door.r{right:0;transform-origin:right center;border-left-width:3px}
+.door svg{width:80%;max-height:45%}
+.retablo.open .door.l{transform:rotateY(-104deg)}
+.retablo.open .door.r{transform:rotateY(104deg)}
+.btn{position:relative;z-index:2;border:0;border-radius:999px;padding:13px 26px;font-weight:800;font-size:17px;color:#2a0f3d;background:linear-gradient(135deg,#ffd23f,#ff9a3c);box-shadow:0 8px 24px rgba(255,154,60,.4);transition:transform .2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn:focus-visible,.pola-btn:focus-visible,.fx-btn:focus-visible{outline:3px solid #6b4bb5;outline-offset:3px}
+.after{position:relative;z-index:2;display:none;flex-direction:column;align-items:center;gap:12px}
+.after.show{display:flex;animation:up .9s ease both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.cuenta{display:flex;gap:10px}
+.cuenta div{min-width:62px;padding:8px 6px;border-radius:14px;background:rgba(255,255,255,.75);border:1px solid #d9c6f5;box-shadow:0 6px 16px rgba(120,80,170,.15)}
+.cuenta b{display:block;font-family:Fraunces,serif;font-size:26px;line-height:1.1}
+.cuenta span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a5fb8}
+.cuenta-txt{margin:0;font-family:Caveat,cursive;font-size:24px;color:#8a1d44}
+</style>
+<header class="cover" id="portada">
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <span class="stick a" aria-hidden="true"></span><span class="stick b" aria-hidden="true"></span>
+  <p class="brand">Yuyay K'uychi presenta</p>
+  <h1>Feliz cumpleaños,<br><em>Any Andrea</em></h1>
+  <p class="sub">22 años · 7 de marzo</p>
+
+  <div class="retablo" id="retablo">
+    <div class="roof"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg></div>
+    <div class="case">
+      <svg class="scene" viewBox="0 0 200 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14a3a0"/><stop offset="1" stop-color="#0a4a5c"/></linearGradient></defs>
+        <rect width="200" height="270" fill="url(#sky)"/>
+        <rect y="236" width="200" height="34" fill="#c4122f"/>
+        <g fill="#2fa05b"><rect x="18" y="130" width="24" height="112" rx="12"/><rect x="156" y="150" width="22" height="92" rx="11"/><rect x="92" y="190" width="20" height="52" rx="10"/></g>
+        <g fill="#3dbb6e"><ellipse cx="60" cy="168" rx="17" ry="26" transform="rotate(-20 60 168)"/><ellipse cx="136" cy="196" rx="15" ry="22" transform="rotate(18 136 196)"/><ellipse cx="34" cy="206" rx="14" ry="19" transform="rotate(12 34 206)"/></g>
+        <g fill="#ff3b5c"><circle cx="54" cy="150" r="3.4"/><circle cx="68" cy="170" r="3.4"/><circle cx="130" cy="184" r="3.4"/><circle cx="142" cy="204" r="3.4"/><circle cx="30" cy="196" r="3.4"/></g>
+        <g><g transform="translate(78 228)"><circle r="8" fill="#fff"/><circle r="3.2" fill="#ffd23f"/></g><g transform="translate(120 230)"><circle r="7" fill="#fff"/><circle r="3" fill="#ffd23f"/></g><g transform="translate(52 232)"><circle r="6" fill="#fff"/><circle r="2.6" fill="#ffd23f"/></g></g>
+      </svg>
+      <div class="plaque">Cumpleaños 22 · Ayacucho</div>
+      <div class="num22">22</div>
+    </div>
+    <div class="door l"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg><svg viewBox="0 0 200 200" aria-hidden="true" style="filter:hue-rotate(70deg)"><use href="#mandala"/></svg></div>
+    <div class="door r"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg><svg viewBox="0 0 200 200" aria-hidden="true" style="filter:hue-rotate(-60deg)"><use href="#mandala"/></svg></div>
+  </div>
+
+  <button class="btn" id="abrir">Abrir el retablo</button>
+  <div class="after" id="after">
+    <div class="cuenta" id="cuenta" aria-hidden="true"><div><b id="cd">0</b><span>días</span></div><div><b id="ch">0</b><span>horas</span></div><div><b id="cm">0</b><span>min</span></div><div><b id="cs">0</b><span>seg</span></div></div>
+    <p class="cuenta-txt" id="cuenta-txt">para tu cumpleaños</p>
+    <button class="btn" id="empezar">Comenzar el recorrido ↓</button>
+  </div>
+</header>
+
+<!-- ============ RECORRIDO: 7 ESTACIONES ============ -->
+<style>
+.station{--r1:-2.2deg;position:relative;color:#3a2150;background:var(--bg);padding:clamp(60px,10vw,110px) 18px clamp(56px,9vw,100px)}
+.station::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px;background:linear-gradient(135deg,transparent 75%,var(--bg) 75%) 0 -8px/16px 16px,linear-gradient(225deg,transparent 75%,var(--bg) 75%) 0 -8px/16px 16px}
+.wm{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.wm svg{position:absolute;right:-28%;top:6%;width:min(120vw,720px);opacity:.2;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.inner{position:relative;max-width:1000px;margin:0 auto}
+.st-head{text-align:center}
+.st-num{display:block;font-family:Fraunces,serif;font-weight:900;font-size:clamp(76px,18vw,140px);line-height:.95;color:transparent;-webkit-text-stroke:2px var(--d)}
+.st-num small{font-size:.32em;opacity:.8}
+.st-kicker{margin:6px 0 2px;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--d);font-weight:800}
+.st-head h2{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(34px,8vw,58px);line-height:1.05;color:#3a2150}
+.papel{position:relative;max-width:560px;margin:30px auto 46px;padding:22px 24px;background:var(--cream);color:var(--plum);font-family:Caveat,cursive;font-weight:500;font-size:clamp(23px,5.6vw,30px);line-height:1.22;text-align:center;transform:rotate(-1deg);border:2px solid var(--c);box-shadow:0 10px 24px rgba(90,60,130,.18)}
+.papel::before{content:"";position:absolute;top:-13px;left:50%;width:96px;height:26px;transform:translateX(-50%) rotate(2deg);background:var(--c);opacity:.7}
+.polas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:34px 26px;align-items:start;justify-items:center}
+.polas.uno{grid-template-columns:minmax(0,340px);justify-content:center}
+.pola{width:100%;max-width:340px;margin:0;padding:10px 10px 12px;background:#fffaf0;border-radius:3px;box-shadow:0 10px 26px rgba(90,60,130,.22);
+ transform:rotate(var(--r)) translateY(0);opacity:1;transition:opacity .8s ease var(--d,0s),transform .8s ease var(--d,0s),box-shadow .3s}
+.js .pola{opacity:0;transform:rotate(var(--r)) translateY(34px)}
+.js .pola.in{opacity:1;transform:rotate(var(--r)) translateY(0)}
+.pola:hover{box-shadow:0 16px 34px rgba(90,60,130,.28),0 0 22px var(--c)}
+.pola-btn{display:block;width:100%;padding:0;border:0;background:none;border-radius:2px;overflow:hidden;cursor:zoom-in}
+.pola img{display:block;width:100%;height:auto;object-fit:cover;border-radius:2px}
+.pola figcaption{margin-top:8px;text-align:center;color:var(--plum);font-family:Caveat,cursive;font-weight:700;font-size:22px;line-height:1.1}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 42px;padding:0;list-style:none}
+.chips li{padding:7px 16px;border-radius:999px;border:2px solid var(--c);background:rgba(255,255,255,.75);font-weight:800;font-size:15px;color:#3a2150;box-shadow:0 4px 12px color-mix(in srgb,var(--c) 30%,transparent)}
+.chips-t{margin:0 0 10px;text-align:center;font-family:Caveat,cursive;font-size:26px;color:var(--d)}
+</style>
+<main id="recorrido"></main>
+
+<!-- ============ FINAL: VELITA + FAMILIA ============ -->
+<style>
+.fin{position:relative;text-align:center;margin-top:60px}
+.fin h3{margin:0 0 6px;font-family:Fraunces,serif;font-size:clamp(28px,6.5vw,42px)}
+.fin p.t{margin:0 auto 18px;max-width:420px;font-family:Caveat,cursive;font-size:26px;color:#6b4bb5}
+.fx-btn{position:relative;border:0;background:none;padding:0;display:block;margin:0 auto}
+.cake{width:min(76vw,300px);height:auto;overflow:visible}
+.flame{transform-origin:center bottom;transform-box:fill-box;animation:fl 1s ease-in-out infinite alternate;filter:drop-shadow(0 0 8px #ffd23f)}
+@keyframes fl{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.88,1.12) rotate(3deg)}}
+.cake.out .flame{animation:none;opacity:0;transition:opacity .4s}
+.humo{opacity:0}
+.cake.out .humo{animation:humo 2.4s ease-out}
+@keyframes humo{0%{opacity:.8;transform:translateY(0)}100%{opacity:0;transform:translateY(-34px)}}
+.deseo{margin:18px auto 0;max-width:460px;font-family:Caveat,cursive;font-size:clamp(26px,6vw,34px);line-height:1.2;color:#8a1d44}
+.fam-wrap{margin-top:70px}
+.fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;text-align:left}
+.card{position:relative;padding:20px 18px 18px;background:var(--cream);color:var(--plum);border-radius:6px;box-shadow:0 10px 22px rgba(90,60,130,.2);border-top:7px solid var(--c)}
+.card b{display:block;font-family:Fraunces,serif;font-size:22px}
+.card small{display:block;margin-bottom:8px;letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:#7a5a98;font-weight:800}
+.card p{margin:0;font-family:Caveat,cursive;font-size:24px;line-height:1.18}
+.tag{position:absolute;top:10px;right:10px;padding:2px 8px;border-radius:99px;background:#ffe9a8;color:#6b4a00;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.nota{margin:16px auto 0;max-width:520px;font-size:13px;color:#6b4bb5;opacity:.9}
+.pie{position:relative;padding:50px 18px 90px;text-align:center;background:#ecdcfb}
+.pie .zz{height:16px;margin:0 auto 22px;max-width:420px;background:repeating-linear-gradient(90deg,#ff4d6d 0 14.28%,#ff9a3c 0 28.56%,#ffd23f 0 42.84%,#3ddc97 0 57.12%,#4cc9f0 0 71.4%,#6c7bff 0 85.68%,#c77dff 0 100%);border-radius:99px}
+.pie p{margin:4px 0;color:#5b3a86}
+.pie .firma{font-family:Caveat,cursive;font-size:30px;color:#6e1f3a}
+.pie .firma a{color:#6e1f3a;text-decoration:underline dotted;text-underline-offset:7px;text-decoration-thickness:2px;cursor:pointer}
+.pie .firma a:hover{color:#6b4bb5}
+.pie .hint{font-size:13px;opacity:.8}
+</style>
+<footer class="pie" id="pie">
+  <div class="zz" aria-hidden="true"></div>
+  <p class="firma">Con cariño, <a href="#" data-yuyay-firma>Yuyay K'uychi</a></p>
+  <p>Tarjeta de ejemplo · diseño personalizado</p>
+  <p class="hint">¿Quieres una tarjeta así? Toca la firma 💜</p>
+</footer>
+
+<!-- Visor de fotos -->
+<style>
+.lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:16px;background:rgba(58,33,80,.93)}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:76vh;border-radius:4px;box-shadow:0 0 40px rgba(255,46,147,.35)}
+.lb p{margin:0;font-family:Caveat,cursive;font-size:28px;color:#ffe9a8;text-align:center}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.12);width:46px;height:46px;border-radius:50%;font-size:24px}
+.lb .x{top:14px;right:14px}.lb .pv{left:10px;top:50%}.lb .nx{right:10px;top:50%}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.mus{position:fixed;right:14px;bottom:14px;z-index:40;width:50px;height:50px;border-radius:50%;border:2px solid #b79ae6;background:#fff;color:#5b3a86;font-size:22px;box-shadow:0 6px 18px rgba(120,80,170,.35);display:none}
+.mus.show{display:block}
+.mus[aria-pressed="true"]{background:#b79ae6;color:#fff}
+.rail{position:fixed;top:0;left:0;right:0;height:6px;display:flex;z-index:45;opacity:0;transition:opacity .8s}
+.rail.show{opacity:1}
+.rail i{flex:1;background:var(--c);opacity:.28;transition:opacity .4s}
+.rail i.on{opacity:1;box-shadow:0 0 12px var(--c)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" id="lbx" aria-label="Cerrar">✕</button>
+  <button class="pv" id="lbp" aria-label="Anterior">‹</button>
+  <img id="lbi" alt="">
+  <p id="lbc"></p>
+  <button class="nx" id="lbn" aria-label="Siguiente">›</button>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button class="mus" id="mus" aria-pressed="false" aria-label="Música de arpa">♪</button>
+
+<script src="yuyay-firma.js"></script>
+<script>
+(()=>{
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ============================================================
+   CONTENIDO — aquí se edita todo (textos, pies de foto, fecha)
+   ============================================================ */
+const FECHA=new Date('2027-03-07T00:00:00-05:00');   // 7 de marzo de 2027, hora de Lima
+const DIM={1:[900,1200],2:[1200,903],3:[672,1200],4:[900,1200],5:[1200,675],6:[900,1200],7:[1200,900],8:[900,1200],9:[1200,900],10:[1200,900],
+ 11:[1200,900],12:[900,1200],13:[1200,900],14:[1200,900],15:[900,1200],16:[900,1200],17:[900,1200],18:[720,718],19:[540,1200],20:[1200,900]};
+const F=(n,cap,alt,extra={})=>({n,src:'fotos/foto-'+String(n).padStart(2,'0')+'.jpg',w:DIM[n][0],h:DIM[n][1],cap,alt,...extra});
+
+const ST=[
+ {color:'Rojo',titulo:'Tu danza',c:'#ff7a93',d:'#b32b4a',bg:'#ffe4ea',
+  texto:'Cuando te pones el sombrero de claveles, el mundo se detiene a mirarte bailar. Tu folklore no es un disfraz: es tu casa, tu orgullo y tu manera de decir «aquí estoy».',
+  fotos:[F(1,'Entre ramas y colores','Any con traje de folklore rosado y azul entre las ramas de un árbol',{pos:'50% 30%'}),
+         F(3,'Pompones al viento','Any con traje de folklore, sombrero con flores amarillas y pompones'),
+         F(2,'Los claveles de tu sombrero','Claveles amarillos sobre un sombrero negro'),
+         F(4,'Mirada de carnaval','Selfie de Any con sombrero de claveles y cintas de colores',{pos:'50% 35%'})]},
+ {color:'Naranja',titulo:'Tu gente',c:'#ffb36b',d:'#a8540d',bg:'#ffeedc',
+  texto:'Mami Magna, papá José, Jhusmaq y Luz: tu primera comparsa. Donde ellos están siempre hay risas, mesa larga y alguien que te hace sentir en casa.',
+  fotos:[F(6,'Carnaval Ayacuchano 2025','Any junto a un retablo pintado con el letrero Carnaval Ayacuchano 2025'),
+         F(7,'Coronas y flores, a nuestra manera','Selfie con una tiara plateada y una diadema de flores rojas'),
+         F(10,'Mesa larga, corazón lleno','Mesa de restaurante con la familia'),
+         F(8,'Almuerzo con sol','Selfie en un restaurante con jardín',{pos:'50% 25%'})]},
+ {color:'Amarillo',titulo:'Corazón de tía',c:'#ffd96b',d:'#7d6200',bg:'#fff8d9',
+  texto:'Un pequeñito llegó a agrandarte el corazón. Ser tía es uno de tus títulos más lindos, y ese cariño se nota.',
+  uno:true,
+  fotos:[F(9,'Tú y tu sobrino 💛','Any recostada junto a su sobrino pequeño')]},
+ {color:'Verde',titulo:'Tus pasos',c:'#7fdcb0',d:'#1f7a52',bg:'#e0f6ea',
+  texto:'De uniforme, de cachimba, de ratito en un museo de café: vas sumando capítulos. Cada año, una versión tuya más segura y más tú.',
+  fotos:[F(11,'Amigas de esos años','Any con dos amigas, con mascarillas, afuera del colegio'),
+         F(19,'Bienvenid@ cachimb@ · Ingeniería de Sistemas 2024','Cupcake de bienvenida a cachimbos de Ingeniería de Sistemas 2024',{pos:'50% 62%',ar:'3/4'}),
+         F(12,'Alitas en el Museo Café Ayacuchano','Any posando con alas de granos de café en el Museo Café Ayacuchano',{pos:'50% 55%',ar:'3/4'})]},
+ {color:'Celeste',titulo:'Tus paseos',c:'#7fd3f2',d:'#1b6f94',bg:'#def1fb',
+  texto:'Sombreros al sol, nubes que pasan y almuerzos sin prisa. Te gustan los días que se sienten como una balada lenta.',
+  fotos:[F(13,'Sombrero de jardín','Any con un sombrero blanco de ala ancha en un jardín'),
+         F(20,'Mirando las nubes','Any mirando el cielo con nubes'),
+         F(14,'Luz baja, mirada tranquila','Retrato de Any con camisa verde',{pos:'50% 30%'})]},
+ {color:'Azul',titulo:'Tus ratitos',c:'#9aa5ff',d:'#3b45b8',bg:'#e4e7ff',
+  texto:'Entre K-pop, baladas y el arpa y el violín que te ponen el corazón a bailar, también te regalas silencio. Tus ratitos contigo también son parte de la fiesta.',
+  chips:['K-pop','Baladas','Arpa y violín (ritmo jarana)','Folklore','Amor'],
+  fotos:[F(15,'Con música en los oídos','Any con audífonos y polo de atrapasueños',{pos:'50% 25%'}),
+         F(16,'Mirando lejos, soñando cerca','Any de perfil mirando a lo lejos',{pos:'50% 25%'}),
+         F(5,'Brillo rojo, cámara y a jugar','Any con sombra de ojos roja frente a la cámara'),
+         F(18,'Escondida tras un libro','Ojos de Any asomando detrás de un libro')]},
+ {color:'Violeta',titulo:'Tú, a los 22',c:'#cfa0ff',d:'#7a3fb0',bg:'#f0e2ff',final:true,uno:true,
+  texto:'Veintidós vueltas al sol y todavía te quedan tantas danzas por bailar. Que este año te encuentre con arpa, con violín y rodeada de la gente que más amas. ¡Feliz cumpleaños, Any!',
+  fotos:[F(17,'Lista para tu año 22','Any de pie con blusa azul marino y falda crema',{pos:'50% 15%'})]}
+];
+
+const FAMILIA=[ // BORRADORES: cada quien los reemplaza con sus propias palabras
+ {n:'Mami Magna',r:'Tu mamá',t:'Hija, gracias por ser mi alegría. Que Dios te cuide y te regale un año lleno de bendiciones.'},
+ {n:'Papá José',r:'Tu papá',t:'Qué orgullo verte crecer. Que este año se te abran todos los caminos.'},
+ {n:'Jhusmaq',r:'En familia',t:'Gracias por tantos momentos juntos. ¡Que este año te devuelva todo lo bonito que das!'},
+ {n:'Luz',r:'En familia',t:'Cuenta conmigo para todas tus danzas y locuras. ¡Feliz cumple!'}
+];
+
+/* ============================================================
+   CONSTRUCCIÓN DEL RECORRIDO
+   ============================================================ */
+const ROT=[-2.2,1.8,-1.2,2.4,-1.8,1.4];
+const todas=[];           // lista plana para el visor
+const main=$('#recorrido'), rail=$('#rail');
+ST.forEach((s,i)=>{
+  const sec=document.createElement('section');
+  sec.className='station'; sec.id='est-'+(i+1); sec.style.setProperty('--c',s.c); sec.style.setProperty('--bg',s.bg);sec.style.setProperty('--d',s.d);
+  let h=`<div class="wm" aria-hidden="true"><svg viewBox="0 0 200 200"><use href="#mandala"/></svg></div><div class="inner">
+   <div class="st-head"><span class="st-num">${i+1}<small>/7</small></span><p class="st-kicker">Estación ${i+1} · ${s.color}</p><h2>${s.titulo}</h2></div>
+   <p class="papel">${s.texto}</p>`;
+  if(s.chips) h+=`<p class="chips-t">Tu banda sonora</p><ul class="chips">${s.chips.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  h+=`<div class="polas${s.uno?' uno':''}">`;
+  s.fotos.forEach((p,k)=>{
+    const idx=todas.push(p)-1, ar=p.ar||(p.w+'/'+p.h);
+    h+=`<figure class="pola" style="--r:${ROT[(i+k)%ROT.length]}deg;--d:${(k*.12).toFixed(2)}s"><button class="pola-btn" data-i="${idx}" aria-label="Ver foto: ${p.cap}"><img src="${p.src}" alt="${p.alt}" width="${p.w}" height="${p.h}" loading="lazy" style="aspect-ratio:${ar};object-position:${p.pos||'50% 40%'}"></button><figcaption>${p.cap}</figcaption></figure>`;
+  });
+  h+='</div>';
+  if(s.final){
+    h+=`<div class="fin">
+      <h3>Pide un deseo ✨</h3><p class="t">Toca la velita para soplarla</p>
+      <button class="fx-btn" id="vela" aria-label="Soplar la velita">
+        <svg class="cake" id="cake" viewBox="0 0 200 190" aria-hidden="true">
+          <ellipse cx="100" cy="176" rx="92" ry="9" fill="#5b3a8633"/>
+          <rect x="22" y="112" width="156" height="62" rx="10" fill="#ff2e93"/><rect x="22" y="112" width="156" height="16" rx="8" fill="#fff4df"/>
+          <g fill="#fff4df"><circle cx="40" cy="132" r="7"/><circle cx="72" cy="136" r="7"/><circle cx="104" cy="132" r="7"/><circle cx="136" cy="137" r="7"/><circle cx="162" cy="132" r="7"/></g>
+          <rect x="40" y="76" width="120" height="38" rx="9" fill="#c77dff"/><rect x="40" y="76" width="120" height="13" rx="6" fill="#fff4df"/>
+          <rect x="72" y="46" width="11" height="30" rx="3" fill="#38e8ff"/><rect x="117" y="46" width="11" height="30" rx="3" fill="#ffd23f"/>
+          <path class="flame" d="M77.5 44c-6-8-2-15 0-20 2 5 8 12 0 20z" fill="#ffb12b"/><path class="flame" d="M122.5 44c-6-8-2-15 0-20 2 5 8 12 0 20z" fill="#ffb12b"/>
+          <g class="humo" stroke="#9a85c4" stroke-width="2" fill="none" stroke-linecap="round"><path d="M77 38q-6-8 0-14t0-12"/><path d="M123 38q-6-8 0-14t0-12"/></g>
+        </svg>
+      </button>
+      <p class="deseo" id="deseo" hidden>Que cada baile, cada canción y cada abrazo de este año sean para ti. 💛</p>
+      <div class="fam-wrap">
+        <h3>Palabras de tu familia</h3>
+        <div class="fam">${FAMILIA.map(f=>`<div class="card"><span class="tag">Borrador</span><b>${f.n}</b><small>${f.r}</small><p>${f.t}</p></div>`).join('')}</div>
+        <p class="nota">Estos mensajes son un borrador de ejemplo: cada quien puede escribir los suyos y reemplazarlos.</p>
+      </div></div>`;
+  }
+  h+='</div>';
+  sec.innerHTML=h; main.appendChild(sec);
+  const seg=document.createElement('i'); seg.style.setProperty('--c',s.d); rail.appendChild(seg);
+});
+
+/* aparición suave al hacer scroll + barra de color activa */
+const segs=$$('i',rail);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.pola').forEach(p=>io.observe(p));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const k=+e.target.id.slice(4)-1;segs.forEach((s,j)=>s.classList.toggle('on',j<=k))}}),{threshold:.2});
+$$('.station').forEach(s=>io2.observe(s));
+
+/* ===== Estrellas de la portada ===== */
+const st=$('#stars');
+for(let i=0;i<70;i++){const s=document.createElement('i');s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${(Math.random()*3.4).toFixed(2)}s;transform:scale(${(.5+Math.random()).toFixed(2)})`;st.appendChild(s)}
+
+/* ===== Cuenta regresiva ===== */
+const cd=$('#cd'),ch=$('#ch'),cm=$('#cm'),cs=$('#cs'),ct=$('#cuenta-txt'),cu=$('#cuenta');
+function tick(){
+  const now=new Date(), ms=FECHA-now;
+  if(ms>0){const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
+    cd.textContent=d;ch.textContent=h;cm.textContent=m;cs.textContent=s;ct.textContent='para tu cumpleaños 22';cu.hidden=false;}
+  else{cu.hidden=true;ct.textContent=(now-FECHA<864e5)?'¡Hoy es tu día! 🎉':'¡22 años de ti! 🌈';}
+}
+tick(); setInterval(tick,1000);
+
+/* ===== Confeti ===== */
+const cv=$('#fx'),cx=cv.getContext('2d');
+function confeti(n=170){
+  if(reduce) return;
+  cv.width=innerWidth;cv.height=innerHeight;
+  const cols=['#ff4d6d','#ff9a3c','#ffd23f','#3ddc97','#4cc9f0','#6c7bff','#c77dff','#ff2e93'];
+  const P=Array.from({length:n},()=>({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.5,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,r:Math.random()*6,vr:(Math.random()-.5)*.3,s:6+Math.random()*8,c:cols[Math.random()*cols.length|0],p:Math.random()<.4}));
+  const t0=performance.now();
+  (function f(t){
+    cx.clearRect(0,0,cv.width,cv.height); let vivo=false;
+    P.forEach(p=>{p.x+=p.vx+Math.sin(p.y/40);p.y+=p.vy;p.r+=p.vr;if(p.y<cv.height+20)vivo=true;
+      cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;
+      if(p.p){cx.beginPath();cx.ellipse(0,0,p.s*.35,p.s*.7,0,0,6.3);cx.fill()}else cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);
+      cx.restore()});
+    if(vivo&&t-t0<6000) requestAnimationFrame(f); else cx.clearRect(0,0,cv.width,cv.height);
+  })(t0);
+}
+
+/* ===== Apertura del retablo ===== */
+document.body.classList.add('locked');
+const ret=$('#retablo'),ab=$('#abrir'),af=$('#after'),mus=$('#mus');
+ab.addEventListener('click',()=>{
+  ret.classList.add('open'); ab.style.display='none';
+  setTimeout(()=>{af.classList.add('show');confeti(110);rail.classList.add('show');mus.classList.add('show');document.body.classList.remove('locked')},1500);
+});
+$('#empezar').addEventListener('click',()=>$('#est-1').scrollIntoView({behavior:reduce?'auto':'smooth'}));
+
+/* ===== Velita ===== */
+$('#vela').addEventListener('click',()=>{const k=$('#cake');if(k.classList.contains('out'))return;k.classList.add('out');$('#deseo').hidden=false;confeti(220)});
+
+/* ===== Visor de fotos ===== */
+const lb=$('#lb'),lbi=$('#lbi'),lbc=$('#lbc');let cur=0;
+function ver(i){cur=(i+todas.length)%todas.length;const p=todas[cur];lbi.src=p.src;lbi.alt=p.alt;lbc.textContent=p.cap;lb.classList.add('on')}
+$$('.pola-btn').forEach(b=>b.addEventListener('click',()=>ver(+b.dataset.i)));
+$('#lbx').onclick=()=>lb.classList.remove('on');$('#lbp').onclick=()=>ver(cur-1);$('#lbn').onclick=()=>ver(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')ver(cur-1);if(e.key==='ArrowRight')ver(cur+1)});
+
+/* ===== Música: arpa sintetizada (o tu propio musica.mp3 si lo agregas junto a index.html) ===== */
+let ac,master,timer,paso=0,sig=0,sonando=false,audio=null,usaSynth=false;const cache={};
+const ACORDES=[[57,60,64,69,64,60],[55,59,62,67,62,59],[53,57,60,65,60,57],[52,56,59,64,59,56]];
+function nota(m){if(cache[m])return cache[m];const f=440*2**((m-69)/12),sr=ac.sampleRate,N=Math.floor(sr*2.8),L=Math.round(sr/f),b=ac.createBuffer(1,N,sr),d=b.getChannelData(0);
+  for(let i=0;i<L;i++)d[i]=(Math.random()*2-1)*(i>0?.6:1)+(i>0?d[i-1]*.4:0);
+  for(let i=L;i<N;i++)d[i]=.4992*(d[i-L]+d[i-L+1]);return cache[m]=b}
+function pulsa(m,t,v){const s=ac.createBufferSource(),g=ac.createGain();s.buffer=nota(m);g.gain.value=v;s.connect(g);g.connect(master);s.start(t)}
+function agenda(){while(sig<ac.currentTime+.5){const ch=ACORDES[Math.floor(paso/6)%4],k=paso%6;pulsa(ch[k],sig,k===0?.55:.32);if(k===0)pulsa(ch[0]-12,sig,.4);sig+=.2;paso++}}
+function synthOn(){
+  if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.5;
+    const dl=ac.createDelay(1),fb=ac.createGain(),lp=ac.createBiquadFilter();dl.delayTime.value=.3;fb.gain.value=.35;lp.type='lowpass';lp.frequency.value=2400;
+    master.connect(ac.destination);master.connect(dl);dl.connect(lp);lp.connect(fb);fb.connect(dl);lp.connect(ac.destination)}
+  ac.resume();sig=ac.currentTime+.05;timer=setInterval(agenda,120);usaSynth=true;sonando=true;mus.setAttribute('aria-pressed','true')}
+function apagar(){if(usaSynth){clearInterval(timer);ac&&ac.suspend()}if(audio)audio.pause();sonando=false;mus.setAttribute('aria-pressed','false')}
+mus.addEventListener('click',()=>{
+  if(sonando){apagar();return}
+  if(usaSynth){ac.resume();sig=ac.currentTime+.05;timer=setInterval(agenda,120);sonando=true;mus.setAttribute('aria-pressed','true');return}
+  if(!audio){audio=new Audio('musica.mp3');audio.loop=true;audio.volume=.7;audio.addEventListener('error',()=>{audio=null;try{synthOn()}catch(e){}})}
+  audio.play().then(()=>{sonando=true;mus.setAttribute('aria-pressed','true')}).catch(()=>{if(!usaSynth)try{synthOn()}catch(e){}});
+});
+})();
+</script>
+</body>
+</html>
